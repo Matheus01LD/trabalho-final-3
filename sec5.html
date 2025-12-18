@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sessão 5</title>
+    <link rel="stylesheet" href="ana.css">
+</head>
+<body>
+
+ <header class="topo">
+        <nav class="menu">
+            <a href="#">Home</a>
+        </nav>
+
+        <h1>SolarWinds (2020)</h1>
+        <p><em>"Uma falha silenciosa que comprometeu governos e empresas no mundo todo."</em></p>
+    </header>
+
+<div class="container">
+
+    <div class="esquerda">
+
+        <section id="s0">
+            <h2>O que é?</h2>
+            <p>A SolarWinds é uma empresa de tecnologia que desenvolve softwares para monitoramento e gerenciamento de redes, sistemas e infraestrutura de TI. Seu produto mais conhecido é o SolarWinds Orion, usado por empresas privadas e órgãos governamentais para acompanhar o funcionamento de servidores, redes e serviços. Por ser um software confiável e amplamente utilizado, as atualizações da SolarWinds eram instaladas automaticamente por muitos clientes.</p>
+            <img src="imagem/Chinese hackers targeted SolarWinds customers in parallel with Russian op.jpg">
+            <hr> 
+
+        </section>
+        <section id="s1">
+            <h2>O que aconteceu?</h2>
+            <p>Em 2020, um ataque sofisticado à cadeia de suprimentos de software comprometeu a SolarWinds, uma empresa de TI dos EUA que fornece o software de monitoramento de rede Orion. Hackers (ligados a um estado-nação russo) conseguiram invadir os sistemas internos da SolarWinds e inserir código malicioso nas atualizações oficiais do software Orion.
+Essas atualizações pareciam legítimas e assinadas digitalmente, então milhares de clientes — inclusive grandes empresas e agências governamentais — as instalaram sem saber que estavam infectadas. 
+Esse ataque ficou conhecido como SUNBURST e só foi divulgado publicamente em dezembro de 2020.</p>
+            <img src="imagem/SolarWinds And Colonial Pipeline Crises Showed 7 Ways To Respond To Cyberattacks — Forbes.jpg">
+            <hr>
+
+
+        </section>
+
+        <section id="s2">
+            <h2>Qual vunerabilidade foi explorada?</h2>
+            <p>A principal vulnerabilidade explorada foi a confiança no processo de atualização de software. Os atacantes conseguiram inserir um backdoor no código do Orion durante o processo interno de desenvolvimento e distribuição. Como o software era legítimo e assinado digitalmente, os sistemas de segurança das vítimas não identificaram a ameaça. Esse backdoor permitia comunicação remota com servidores controlados pelos atacantes, possibilitando espionagem e movimentação dentro das redes infectadas.</p>
+            <img src="imagem/solar wind hack wikipedia.jpg">
+            <hr>
+        </section>
+
+        <section id="s3">
+            <h2>Impacto do ataque</h2>
+            <p>O impacto foi extremamente grave e de grande escala. Cerca de 18 mil clientes instalaram a versão comprometida do Orion, incluindo grandes empresas e diversas agências do governo dos Estados Unidos, como Tesouro, Justiça e Segurança Interna. Os invasores tiveram acesso prolongado a sistemas sensíveis, podendo roubar informações, monitorar comunicações e comprometer a segurança nacional. O ataque é considerado um dos mais sofisticados e perigosos da história da cibersegurança.</p>
+            <img src="imagem/solarwinds hack companies affected.jpg">
+            <hr>
+
+        </section>
+        <section id="s4">
+            <h2>Como poderia ser evitado</h2>
+            <p>Embora seja difícil impedir totalmente ataques desse nível, medidas mais rigorosas poderiam reduzir o risco, como:<br>
+            • Maior segurança no ambiente de desenvolvimento; <br>
+            • Validação mais rigorosa do código antes das atualizações; <br>
+            • Monitoramento avançado de comportamentos suspeitos; <br>
+            • Adoção do modelo Zero Trust, que não confia automaticamente em nenhum software ou acesso, mesmo que seja interno ou assinado digitalmente. <br>
+            Essas práticas ajudariam a detectar atividades anômalas e limitar o impacto de uma invasão.</p>
+            <img src="imagem/4 Ways to Prevent a SolarWinds-Style Hack From Hitting Your Small Business.jpg">
+            
+        </section>
+    </div>
+
+    <div class="direita">
+        <p data-id="s0">O que é?</p>
+        <p data-id="s1">O que aconteceu?</p>
+        <p data-id="s2">Qual vunerabilidade foi explorada?</p>
+        <p data-id="s3">Impacto do ataque</p>
+        <p data-id="s4">Como poderia ser evitado</p>
+    </div>
+
+</div>
+
+<script src="cons.js"></script>
+</body>
+</html>

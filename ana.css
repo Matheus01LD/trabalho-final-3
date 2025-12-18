@@ -1,0 +1,100 @@
+body {
+    background-image: url('https://i.pinimg.com/1200x/f9/8e/30/f98e305630ffa077817205232af96ced.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.esquerda {
+    width: 70%;
+    overflow-y: scroll;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 5px;
+    line-height: 24px;
+    background: rgba(26, 26, 46, 0.95);
+    color: #fff;
+    backdrop-filter: blur(10px);
+}
+
+.esquerda img {
+    display: block;
+    margin: 20px auto;
+    height: 60%;
+    width: 75%;
+    padding: 20px;
+}
+
+.direita {
+    width: 30%;
+    padding: 30px;
+    padding-top: 60px;
+    background: rgba(26, 26, 46, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+
+.direita p {
+    color: #e0e0e0;
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 70px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.direita p.ativo {
+    color: #00d4ff;
+    font-weight: bold;
+}
+
+.topo {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.topo h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.menu {
+    position: absolute;
+    left: 15px;
+    top: 0;
+    background-color: rgba(0, 212, 255, 0.1);
+    padding: 10px 18px;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #00d4ff;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #00d4ff;
+    margin: 50px;
+}

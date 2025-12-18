@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessão 2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Métodos de Invasão</h1>
+            <p class="subtitle">Conheça as principais técnicas utilizadas por hackers para invadir sistemas</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="methods-section">
+            <div class="container">
+                <div class="cards-grid">
+                    <!-- Scanning -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Scanning</h3>
+                        <p>O scanning é o processo de varredura de redes e sistemas em busca de vulnerabilidades, portas abertas e serviços disponíveis. É a primeira etapa de reconhecimento antes de um ataque.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Usar ferramentas como Nmap para descobrir portas abertas em um servidor web.
+                        </div>
+                    </div>
+
+                    <!-- SQL Injection -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>SQL Injection</h3>
+                        <p>Consiste em inserir código SQL malicioso em campos de entrada de aplicações web, explorando falhas na validação de dados para manipular bancos de dados.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Inserir "' OR '1'='1" em um campo de login para burlar a autenticação.
+                        </div>
+                    </div>
+
+                    <!-- XSS -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>XSS (Cross-Site Scripting)</h3>
+                        <p>Ataque que injeta scripts maliciosos em páginas web visualizadas por outros usuários, permitindo roubo de cookies, redirecionamento ou execução de ações não autorizadas.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Inserir "&lt;script&gt;alert('XSS')&lt;/script&gt;" em um campo de comentário de um blog.
+                        </div>
+                    </div>
+
+                    <!-- Engenharia Social -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h3>Engenharia Social</h3>
+                        <p>Técnica que explora a psicologia humana para obter informações confidenciais, manipulando pessoas através de confiança, medo ou urgência.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Ligar fingindo ser do suporte técnico pedindo credenciais de acesso.
+                        </div>
+                    </div>
+
+                    <!-- Força Bruta -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Força Bruta</h3>
+                        <p>Método que tenta todas as combinações possíveis de senhas ou chaves até encontrar a correta, utilizando automação para acelerar o processo.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Usar ferramentas como Hydra para tentar milhões de senhas em uma conta de email.
+                        </div>
+                    </div>
+
+                    <!-- Phishing -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <h3>Phishing</h3>
+                        <p>Ataque que utiliza emails, sites ou mensagens falsas para enganar usuários e roubar credenciais, dados financeiros ou instalar malware.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Email falso do banco pedindo atualização de dados pessoais com link malicioso.
+                        </div>
+                    </div>
+
+                    <!-- Ransomware -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>Ransomware</h3>
+                        <p>Malware que criptografa arquivos do usuário e exige pagamento (resgate) para restaurar o acesso aos dados.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Infectar um computador com WannaCry, que criptografa todos os arquivos e pede bitcoin.
+                        </div>
+                    </div>
+
+                    <!-- Ataques a APIs -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <h3>Ataques a APIs</h3>
+                        <p>Exploração de vulnerabilidades em interfaces de programação de aplicações (APIs) para acessar dados não autorizados ou executar ações maliciosas.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Manipular parâmetros de uma API REST para acessar dados de outros usuários.
+                        </div>
+                    </div>
+
+                    <!-- Vulnerabilidades CVE -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <h3>Vulnerabilidades CVE</h3>
+                        <p>Exploração de vulnerabilidades conhecidas e documentadas no Common Vulnerabilities and Exposures (CVE), que ainda não foram corrigidas.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Explorar CVE-2017-0144 (EternalBlue) para comprometer sistemas Windows.
+                        </div>
+                    </div>
+
+                    <!-- Exploits automatizados -->
+                    <div class="attack-card">
+                        <div class="card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Exploits automatizados</h3>
+                        <p>Uso de ferramentas automatizadas que detectam e exploram vulnerabilidades conhecidas sem intervenção manual do atacante.</p>
+                        <div class="example">
+                            <strong>Exemplo:</strong> Ferramentas como Metasploit que automatizam a exploração de vulnerabilidades.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
